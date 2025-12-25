@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pricing Plans</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section class="pricing" aria-labelledby="pricing-title">
+  <header class="pricing-header">
+    <h2 id="pricing-title">Simple Pricing</h2>
+    <p>Choose the plan that fits your needs</p>
+
+    <div class="billing-toggle">
+      <span>Monthly</span>
+      <button id="billingToggle" aria-pressed="false">
+        <span class="knob"></span>
+      </button>
+      <span>Yearly</span>
+    </div>
+  </header>
+
+  <div class="plans">
+
+    <!-- BASIC -->
+    <article class="plan">
+      <h3>Basic</h3>
+      <p class="price" data-month="9" data-year="90">$9</p>
+
+      <ul>
+        <li>1 Project</li>
+        <li>Email Support</li>
+        <li>Basic Analytics</li>
+      </ul>
+
+      <button class="cta">Get Started</button>
+    </article>
+
+    <!-- PRO (Most Popular) -->
+    <article class="plan popular">
+      <span class="badge">Most Popular</span>
+      <h3>Pro</h3>
+      <p class="price" data-month="19" data-year="190">$19</p>
+
+      <ul>
+        <li>10 Projects</li>
+        <li>Priority Support</li>
+        <li>Advanced Analytics</li>
+      </ul>
+
+      <button class="cta">Get Started</button>
+    </article>
+
+    <!-- ENTERPRISE -->
+    <article class="plan">
+      <h3>Enterprise</h3>
+      <p class="price" data-month="39" data-year="390">$39</p>
+
+      <ul>
+        <li>Unlimited Projects</li>
+        <li>Dedicated Support</li>
+        <li>Custom Solutions</li>
+      </ul>
+
+      <button class="cta">Contact Sales</button>
+    </article>
+
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
